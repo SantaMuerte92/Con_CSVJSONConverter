@@ -1,0 +1,15 @@
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.AssemblyInfoInputs.cache
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.AssemblyInfo.cs
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.csproj.CoreCompileInputs.cache
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.sourcelink.json
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\bin\Debug\net10.0\Con_CSVJSONConverter.exe
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\bin\Debug\net10.0\Con_CSVJSONConverter.deps.json
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\bin\Debug\net10.0\Con_CSVJSONConverter.runtimeconfig.json
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\bin\Debug\net10.0\Con_CSVJSONConverter.dll
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\bin\Debug\net10.0\Con_CSVJSONConverter.pdb
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.dll
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\refint\Con_CSVJSONConverter.dll
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.pdb
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\Con_CSVJSONConverter.genruntimeconfig.cache
+C:\Users\FIA\Projekte\Con_CSVJSONConverter\Con_CSVJSONConverter\obj\Debug\net10.0\ref\Con_CSVJSONConverter.dll
